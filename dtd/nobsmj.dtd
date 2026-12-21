@@ -1,0 +1,38 @@
+<!-- Dictionary root -->
+<!ELEMENT r (e+)>
+<!ATTLIST r
+    xmlns:xhtml CDATA #REQUIRED
+    id CDATA #REQUIRED
+    xml:lang CDATA #REQUIRED
+>
+
+<!-- Dictionary entry -->
+<!ELEMENT e (lg, mg)>
+
+<!-- Lemma group -->
+<!ELEMENT lg (l)>
+
+<!-- Lemma -->
+<!ELEMENT l (#PCDATA)>
+<!ATTLIST l
+    pos CDATA #REQUIRED
+    src CDATA #REQUIRED
+>
+
+<!-- Meaning group -->
+<!ELEMENT mg (tg)>
+
+<!-- Translation group -->
+<!ELEMENT tg (re?, t+)>
+<!ATTLIST tg
+    xml:lang CDATA #REQUIRED
+>
+
+<!-- Translation -->
+<!ELEMENT t (#PCDATA)>
+<!ATTLIST t
+    pos CDATA #REQUIRED
+>
+
+<!-- Domain or usage restriction -->
+<!ELEMENT re (#PCDATA)>
